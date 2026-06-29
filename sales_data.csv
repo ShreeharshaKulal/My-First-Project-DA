@@ -1,0 +1,11 @@
+Transaction_ID,Product,Quantity,Price,Region
+1,Laptop,1,1200,North
+2,Mouse,3,25,North
+3,Monitor,2,300,East
+4,Laptop,1,1200,South
+5,Monitor,1,300,West
+6,Mouse,10,25,South
+7,Keyboard,4,50,East
+8,Laptop,2,1200,West
+9,Monitor,3,300,North
+10,Keyboard,1,50,South
